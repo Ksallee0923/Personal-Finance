@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Delete Transaction</h2>
+<p>Delete {{ obj.date }} — {{ obj.category.name }} — ${{ obj.amount }}?</p>
+<form method="post">{% csrf_token %}<button>Yes, delete</button>
+<a href="{% url 'transaction_list' %}">Cancel</a></form>
+{% endblock %}
